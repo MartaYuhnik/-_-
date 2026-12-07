@@ -1,0 +1,247 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://example.org/iiif/garf_5325_9_223_30/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "ru": [
+      "ГАРФ, ф. 5325, оп. 9, д. 223, л. 25–30"
+    ]
+  },
+  "summary": {
+    "ru": [
+      "Оцифрованный архивный документ из Государственного архива Российской Федерации (ГАРФ). Фонд 5325, опись 9, дело 223, листы 25–30."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "ru": ["Хранилище"]
+      },
+      "value": {
+        "ru": ["Государственный архив Российской Федерации (ГАРФ)"]
+      }
+    },
+    {
+      "label": {
+        "ru": ["Фонд"]
+      },
+      "value": {
+        "ru": ["5325"]
+      }
+    },
+    {
+      "label": {
+        "ru": ["Опись"]
+      },
+      "value": {
+        "ru": ["9"]
+      }
+    },
+    {
+      "label": {
+        "ru": ["Дело"]
+      },
+      "value": {
+        "ru": ["223"]
+      }
+    },
+    {
+      "label": {
+        "ru": ["Количество листов"]
+      },
+      "value": {
+        "ru": ["6"]
+      }
+    },
+    {
+      "label": {
+        "ru": ["Формат изображения"]
+      },
+      "value": {
+        "ru": ["image/jpeg"]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/1",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 25"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/1/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/1/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_25.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/2",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 26"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/2/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/2/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_26.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/3",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 27"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/3/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/3/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/4",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 28"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/4/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/4/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_28.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/5",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 29"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/5/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/5/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_29.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/6",
+      "type": "Canvas",
+      "height": 3508,
+      "width": 2480,
+      "label": {
+        "ru": ["Лист 30"]
+      },
+      "items": [
+        {
+          "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/6/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/iiif/garf_5325_9_223_30/canvas/6/page/1",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/MartaYuhnik/-_-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_30.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 3508,
+                "width": 2480
+              },
+              "target": "https://example.org/iiif/garf_5325_9_223_30/canvas/6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
